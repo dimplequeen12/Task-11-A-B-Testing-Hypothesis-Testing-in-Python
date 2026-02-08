@@ -1,0 +1,5 @@
+1.An A/B test was conducted to compare Email and Social campaigns using expected uplift as the performance metric.
+
+2.The independent t-test produced a p-value greater than 0.05. Therefore, the null hypothesis could not be rejected.
+
+3.This indicates that there is no statistically significant difference between the two campaign channels.
